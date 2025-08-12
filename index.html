@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
-<title>幸运转盘 — Emily 固定中奖（沉稳神秘风）</title>
+<title>幸运转盘  </title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{ --bg:#05040a; --card:rgba(18,16,24,0.75); --gold:#c59b4a; --muted:#e9e6ea; --accent:#b27aff; }
@@ -50,7 +50,7 @@ canvas{border-radius:50%;width:100%;height:auto;display:block;filter:drop-shadow
 </head>
 <body>
   <div class="container" id="app">
-    <div class="header"><div class="title">幸运转盘 — 沉稳神秘风</div></div>
+    <div class="header"><div class="title">MXS 幸运轮盘</div></div>
     <div class="panel" style="display:flex;flex-direction:column;align-items:center;gap:12px">
       <div id="wheel-wrap" aria-live="polite">
         <canvas id="wheel" width="800" height="800" role="img" aria-label="幸运轮盘"></canvas>
@@ -243,7 +243,7 @@ async function init(){
 }
 function onSpin(){
   const played = loadLS(PLAYED_KEY);
-  if(played){ showResult(null, '您已参与抽奖（每设备仅限一次）。'); return; }
+  if(played){ showResult(null, '您已参与抽奖（请升级VIP权限）。'); return; }
   if(isSpinning) return;
   if(remaining <= 0){ showResult(null, '抽奖机会已用完'); return; }
   // allow audio by user gesture: play a quick silent sound to enable mobile audio context if needed
